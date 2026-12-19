@@ -14,7 +14,7 @@ A searchable browser for the runewords of Chaos Empire, a Diablo II mod. It list
 
 ## Development
 
-The deployment builds with Node.js 24, so use that version locally too.
+The deployment builds with Node.js 26, so use that version locally too.
 
 ```sh
 npm ci
