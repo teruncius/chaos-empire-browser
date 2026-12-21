@@ -30,7 +30,7 @@ npm run dev
 | `npm run format`       | Format with oxfmt                  |
 | `npm run format:check` | Check formatting without writing   |
 
-The `justfile` also has `just run`, `just lint` (includes a type-check) and `just format`.
+The `justfile` also has `just run`, `just check` (lint and type-check), `just lint`, `just typecheck` and `just format`.
 
 ## Data
 
